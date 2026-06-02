@@ -1,10 +1,8 @@
 <template>
   <v-app>
-    <NavBar />
-    <v-main>
-      <v-container>
-        <router-view />
-      </v-container>
+    <NavBar v-if="!['login', 'register'].includes($route.name)" />
+    <v-main style="background-color: #141414; min-height: 100vh; color: white;">
+      <router-view />
     </v-main>
   </v-app>
 </template>
